@@ -17,7 +17,7 @@
     "coverage": "nyc npm test",
     "lint": "eslint lib/ tests/",
     "prepare": "husky install",
-    "build-types": "tsc lib/microservice-call.js --declaration --allowJs --emitDeclarationOnly --outDir types"
+    "build-types": "node init && tsc lib/microservice-call.js --declaration --allowJs --emitDeclarationOnly --outDir types"
   },
   "repository": {
     "type": "git",
